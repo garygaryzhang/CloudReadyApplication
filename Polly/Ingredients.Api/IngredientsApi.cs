@@ -34,7 +34,7 @@ namespace Ingredients.Api
 
             var rand = new Random();
             var next = rand.Next(0, 10);
-            log.LogInformation(next);
+            log.LogInformation("Random value: {Next}", next);
             if (next % 2 == 1 || next % 4 == 0)
             {
                 response.StatusCode = HttpStatusCode.InternalServerError;
